@@ -23,10 +23,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "http://github.com/cfsghost/passport-github.git"
+    "url": "git+https://github.com/cfsghost/passport-github.git"
   },
   "bugs": {
-    "url": "http://github.com/cfsghost/passport-github/issues"
+    "url": "https://github.com/cfsghost/passport-github/issues"
   },
   "licenses": [
     {
